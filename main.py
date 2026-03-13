@@ -4,7 +4,7 @@ from aiogram.filters import Command
 from aiogram.utils.keyboard import ReplyKeyboardBuilder
 
 # Твой рабочий токен
-TOKEN = '8789960650:AAGOhkGYsbZsgBeOys4Q4CrZL3yvzmQa_9M'
+TOKEN = '8667339375:AAGHz6IuRXV5mVJdufvOxBSYJvrUq9belqQ'
 bot = Bot(token=TOKEN)
 dp = Dispatcher()
 
