@@ -116,5 +116,5 @@ async def main():
     asyncio.create_task(income_loop())
     await dp.start_polling(bot)
 
-if name == "main":
+if _name_ == "_main_":
     asyncio.run(main())
